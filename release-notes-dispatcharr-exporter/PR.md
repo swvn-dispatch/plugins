@@ -1,3 +1,3 @@
-feat: integrate Stream Usage and simplify server management
+release: v3.4.0
 
-Add an optional integration with the Stream Usage plugin and automatic server management, with metric settings that take effect on the next scrape. The update requires Dispatcharr v0.34.0 or later and removes manual server controls.
+Merge v3.4.0 into main, including the Stream Usage plugin integration, automatic server management, and settings improvements. This release requires Dispatcharr v0.34.0 or later.
