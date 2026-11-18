@@ -1,6 +1,9 @@
-**v0.6.0 highlights**
+**Multiview v0.7.0 highlights**
 
-- Watch multiviews in 4K with the new output preset.
-- Automatically reload active multiviews when their channels or stream settings change, or reload them all from plugin settings.
-- Choose whether compatible players show generated audio track labels.
-- Enjoy more reliable tile recovery and improved audio synchronization during playback.
+- Configure classic layouts with an ordered channel table and organized settings sections.
+- Choose 29.97 or 59.94 fps output for broadcast sources.
+- Gather a two-minute diagnostic report from active multiviews without interrupting playback.
+- Get smoother tile playback and more reliable stream reloads and reconnections.
+- Keep playlists, guide data, backgrounds, and PyAV in persistent plugin storage.
+
+**Requires Dispatcharr 0.34.0 or later.**
