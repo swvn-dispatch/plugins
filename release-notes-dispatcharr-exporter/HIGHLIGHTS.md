@@ -1,1 +1,4 @@
-- Monitor Packet Slapper latency during downloads and uploads, and see when a scheduled speedtest was last skipped because someone was watching.
+- Integrate with the Stream Usage plugin to monitor sampled traffic totals by user, channel, and time period. Thanks to @funkasaur for [#19](https://github.com/swvn-dispatch/dispatcharr-exporter/pull/19).
+- Metric and integration settings take effect on the next scrape. Server settings require a plugin reload.
+- The metrics server starts automatically when the plugin is enabled and stops when it is disabled.
+- Requires Dispatcharr v0.34.0 or later. Approve the requested capabilities and restart Dispatcharr when upgrading from an older exporter version.
