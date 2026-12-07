@@ -38,7 +38,7 @@
     {
       "slug": "twitcharr",
       "name": "Twitcharr",
-      "description": "A live-TV lineup for Dispatcharr. Add Twitch or Kick channels and Twitch discovery rules, then sync channels, streams and XMLTV guide data.",
+      "description": "A polished live-TV lineup for Dispatcharr. Add Twitch, YouTube, or Kick channels and Twitch discovery rules, then sync channels, streams and XMLTV guide data.",
       "author": "eliasbruno124",
       "license": "MIT",
       "manifest_url": "plugins/twitcharr/manifest.json",
