@@ -340,6 +340,7 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}/_trusted/.github/pluginctl/src
           SLUG: ${{ steps.config.outputs.slug }}
           REVISION: ${{ steps.codeql-revision.outputs.sha }}
+          INIT_OUTCOME: ${{ steps.codeql-init.outcome }}
           ANALYZE_OUTCOME: ${{ steps.codeql-analyze.outcome }}
           FOUND: ${{ steps.codeql-languages.outputs.found }}
           LANGUAGES: ${{ steps.codeql-languages.outputs.languages }}
@@ -348,8 +349,10 @@ jobs:
           python3 ../.github/scripts/codeql_preflight.py check-sarif sarif-results "$SLUG" "$FOUND" "$ANALYZE_OUTCOME"
           MATRIX=$(jq -cn --arg slug "$SLUG" '[$slug]')
           python3 -m pluginctl sarif --results-dir sarif-results --repo Dispatcharr/Plugins \
-            --sha "$REVISION" --matrix "$MATRIX" --analyze-outcome "$ANALYZE_OUTCOME" \
-            --found "$FOUND" --languages "$LANGUAGES" --unscanned-langs "$UNSCANNED"
+            --sha "$REVISION" --matrix "$MATRIX" --init-outcome "$INIT_OUTCOME" \
+            --analyze-outcome "$ANALYZE_OUTCOME" --found "$FOUND" --languages "$LANGUAGES" \
+            --unscanned-langs "$UNSCANNED" \
+            --informational-rules ../_trusted/.github/codeql/informational-rules.json
 
       - name: Enforce CodeQL preflight
         if: steps.check.outputs.skip == 'false' && !(github.event_name == 'workflow_dispatch' && inputs.skip_codeql)
