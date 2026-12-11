@@ -52,6 +52,16 @@
       "min_dispatcharr_version": "v0.34.0"
     },
     {
+      "version": "0.2.1-dev-f2edb266",
+      "url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.1-dev-f2edb266/logo-library-0.2.1-dev-f2edb266.zip",
+      "checksum_sha256": "ab5656267b34a96a1873491f1c65997700935474305e7788963ef06d2cea23b7",
+      "build_timestamp": "2026-12-11T15:27:48Z",
+      "prerelease": true,
+      "commit_sha": "f2edb266b4eeb85edf94f5a34eaf7bfb9cf5987f",
+      "commit_sha_short": "f2edb266",
+      "min_dispatcharr_version": "v0.34.0"
+    },
+    {
       "version": "0.2.0-dev-fde57f53",
       "url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.0-dev-fde57f53/logo-library-0.2.0-dev-fde57f53.zip",
       "checksum_sha256": "3316ab938fe3702d7e38cc8886a5088e8b01a237e3c0c59ebfa087479870bf3f",
@@ -59,16 +69,6 @@
       "prerelease": true,
       "commit_sha": "fde57f53eea9c89c1b1b90fd90dd90a02935e8cf",
       "commit_sha_short": "fde57f53",
-      "min_dispatcharr_version": "v0.34.0"
-    },
-    {
-      "version": "0.2.0-dev-4339ea98",
-      "url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.0-dev-4339ea98/logo-library-0.2.0-dev-4339ea98.zip",
-      "checksum_sha256": "347f52ef37844602920699b96c20ec9350fedbc478458cf2fc4175e05cf8a571",
-      "build_timestamp": "2026-11-17T01:24:26Z",
-      "prerelease": true,
-      "commit_sha": "4339ea987691bc2318b726a22874ddf296dc9961",
-      "commit_sha_short": "4339ea98",
       "min_dispatcharr_version": "v0.34.0"
     }
   ],
