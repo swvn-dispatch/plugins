@@ -4,8 +4,17 @@
   "description": "Assign channel logos from a catalog (like the tv-logo/tv-logos repo) using manual mappings or group-based automatic matching.",
   "author": "sethwv",
   "license": "MIT",
-  "latest_version": "0.2.0",
+  "latest_version": "0.2.1",
   "versions": [
+    {
+      "version": "0.2.1",
+      "url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.1/logo-library-0.2.1.zip",
+      "checksum_sha256": "56f27076400b051f209b501b3dc8d2ce0f55cc9b54cc41486b5aa304eaa091e5",
+      "build_timestamp": "2026-12-11T15:26:24Z",
+      "commit_sha": "6ed00b3b2ce6a22ca86a1e4a7801c5b682321da2",
+      "commit_sha_short": "6ed00b3b",
+      "min_dispatcharr_version": "v0.34.0"
+    },
     {
       "version": "0.2.0",
       "url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.0/logo-library-0.2.0.zip",
@@ -64,12 +73,12 @@
     }
   ],
   "latest": {
-    "version": "0.2.0",
-    "url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.0/logo-library-0.2.0.zip",
-    "checksum_sha256": "a38db8ae192b4bac35145a65889602ca559625b9428a447a83409fc892e61788",
-    "build_timestamp": "2026-11-17T01:24:11Z",
-    "commit_sha": "4339ea987691bc2318b726a22874ddf296dc9961",
-    "commit_sha_short": "4339ea98",
+    "version": "0.2.1",
+    "url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.1/logo-library-0.2.1.zip",
+    "checksum_sha256": "56f27076400b051f209b501b3dc8d2ce0f55cc9b54cc41486b5aa304eaa091e5",
+    "build_timestamp": "2026-12-11T15:26:24Z",
+    "commit_sha": "6ed00b3b2ce6a22ca86a1e4a7801c5b682321da2",
+    "commit_sha_short": "6ed00b3b",
     "min_dispatcharr_version": "v0.34.0"
   }
 }
