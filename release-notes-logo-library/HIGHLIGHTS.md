@@ -1,6 +1,3 @@
-**Logo Library v0.2.0**
+**Logo Library v0.2.1**
 
-- Clean up channel name prefixes, suffixes, or patterns before Auto Match.
-- Create manual mapping rows for channels skipped or failed by Auto Match.
-- Match more regional logos, local stations, and numbered channels.
-- See updated catalog choices and bulk settings changes without manually reloading the plugin.
+- Match East, West, and Pacific feeds to base channel logos when a more specific match is unavailable.
