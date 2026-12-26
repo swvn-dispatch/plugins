@@ -36,16 +36,6 @@
       "help_url": "https://github.com/swvn-dispatch/dispatcharr-multiview"
     },
     {
-      "slug": "twitcharr",
-      "name": "Twitcharr",
-      "description": "A polished live-TV lineup for Dispatcharr. Add Twitch, YouTube, or Kick channels and Twitch discovery rules, then sync channels, streams and XMLTV guide data.",
-      "author": "eliasbruno124",
-      "license": "MIT",
-      "manifest_url": "plugins/twitcharr/manifest.json",
-      "icon_url": "plugins/twitcharr/logo.png",
-      "help_url": "https://github.com/eliasbruno124-dev/Twitcharr"
-    },
-    {
       "slug": "source_switch",
       "name": "Source Switch",
       "description": "Mobile-friendly dashboard for live, VOD, and catch-up connections, with live source switching",
