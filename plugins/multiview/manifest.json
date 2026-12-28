@@ -142,6 +142,16 @@
       "min_dispatcharr_version": "v0.22.0"
     },
     {
+      "version": "0.7.1-dev-f03f7ddf",
+      "url": "https://github.com/swvn-dispatch/dispatcharr-multiview/releases/download/v0.7.1-dev-f03f7ddf/multiview-0.7.1-dev-f03f7ddf.zip",
+      "checksum_sha256": "079f040fe4c2d580fa3aec55d8676bc5adedee4724aecdc72c9748af29f70d65",
+      "build_timestamp": "2026-12-28T20:52:21Z",
+      "prerelease": true,
+      "commit_sha": "f03f7ddf376bb839dfd6e0163a81baeca27e60e9",
+      "commit_sha_short": "f03f7ddf",
+      "min_dispatcharr_version": "v0.34.0"
+    },
+    {
       "version": "0.7.1-dev-89a981d7",
       "url": "https://github.com/swvn-dispatch/dispatcharr-multiview/releases/download/v0.7.1-dev-89a981d7/multiview-0.7.1-dev-89a981d7.zip",
       "checksum_sha256": "76a6d6261249f7b350a1ea1c5fad9ba11e7bcb6a12245b6cc5a9719e139925d5",
@@ -149,16 +159,6 @@
       "prerelease": true,
       "commit_sha": "89a981d7883d6c52f5f923afdc59aba6610fdef1",
       "commit_sha_short": "89a981d7",
-      "min_dispatcharr_version": "v0.34.0"
-    },
-    {
-      "version": "0.7.0-dev-e5e65faa",
-      "url": "https://github.com/swvn-dispatch/dispatcharr-multiview/releases/download/v0.7.0-dev-e5e65faa/multiview-0.7.0-dev-e5e65faa.zip",
-      "checksum_sha256": "5cc868a370a9d470ad985ff87404720954d05308a8c5430ac2819037f440784a",
-      "build_timestamp": "2026-12-15T16:54:51Z",
-      "prerelease": true,
-      "commit_sha": "e5e65faa88977f7798ee5553646b5264945a592b",
-      "commit_sha_short": "e5e65faa",
       "min_dispatcharr_version": "v0.34.0"
     }
   ],
