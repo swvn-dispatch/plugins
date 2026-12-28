@@ -153,6 +153,16 @@
       "commit_sha_short": "6b2c98fa"
     },
     {
+      "version": "3.4.0-dev-0941298e",
+      "url": "https://github.com/swvn-dispatch/dispatcharr-exporter/releases/download/v3.4.0-dev-0941298e/dispatcharr-exporter-3.4.0-dev-0941298e.zip",
+      "checksum_sha256": "64175b4b4900e4fb2e5cc4696db426e736c17ecc5fe54a1a97987f1d947926ca",
+      "build_timestamp": "2026-12-28T21:05:24Z",
+      "prerelease": true,
+      "commit_sha": "0941298e9c1328caba4706faeeb15350b08a7a96",
+      "commit_sha_short": "0941298e",
+      "min_dispatcharr_version": "v0.35.0"
+    },
+    {
       "version": "3.4.0-dev-39201163",
       "url": "https://github.com/swvn-dispatch/dispatcharr-exporter/releases/download/v3.4.0-dev-39201163/dispatcharr-exporter-3.4.0-dev-39201163.zip",
       "checksum_sha256": "52b4ca626ead7b307abcb8ac5077f82173b74e5b264168ddbae93cc2b37992ad",
@@ -161,16 +171,6 @@
       "commit_sha": "39201163fe8c4a750ebc438c1d633cb180d80d0c",
       "commit_sha_short": "39201163",
       "min_dispatcharr_version": "v0.35.0"
-    },
-    {
-      "version": "3.4.0-dev-d1984abe",
-      "url": "https://github.com/swvn-dispatch/dispatcharr-exporter/releases/download/v3.4.0-dev-d1984abe/dispatcharr-exporter-3.4.0-dev-d1984abe.zip",
-      "checksum_sha256": "336eaa283210da69c773349f8c945b0c8a3075fb08110ba8126526691ed260af",
-      "build_timestamp": "2026-12-26T14:27:01Z",
-      "prerelease": true,
-      "commit_sha": "d1984abed442df83698d3e79f35be612f8d90946",
-      "commit_sha_short": "d1984abe",
-      "min_dispatcharr_version": "v0.34.0"
     }
   ],
   "latest": {
