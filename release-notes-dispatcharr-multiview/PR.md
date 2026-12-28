@@ -1,3 +1,3 @@
-Add diagnostic sampling, channel tables, and smoother playback
+Fix FFmpeg 9 playback and stream startup handling
 
-Multiview v0.7.0 adds active-stream diagnostics, broadcast frame-rate options, and an ordered channel table. It also improves tile playback, stream recovery, settings reliability, and persistent plugin storage. This release requires Dispatcharr 0.34.0 or later.
+Multiview v0.7.1 fixes startup with FFmpeg 9 and improves failure handling, error reporting, and connection cleanup when streams cannot start or stop unexpectedly.
