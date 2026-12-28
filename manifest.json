@@ -54,6 +54,22 @@
       "manifest_url": "plugins/source_switch/manifest.json",
       "icon_url": "plugins/source_switch/logo.png",
       "help_url": "https://github.com/swvn-dispatch/source-switch"
+    },
+    {
+      "slug": "logo_library",
+      "name": "Logo Library",
+      "description": "Assign channel logos from a catalog (like the tv-logo/tv-logos repo) using manual mappings or group-based automatic matching.",
+      "author": "sethwv",
+      "license": "MIT",
+      "latest_version": "0.2.1",
+      "last_updated": "2026-12-11T15:26:24Z",
+      "manifest_url": "plugins/logo_library/manifest.json",
+      "latest_url": "https://github.com/swvn-dispatch/logo-library/releases/download/v0.2.1/logo-library-0.2.1.zip",
+      "latest_sha256": "56f27076400b051f209b501b3dc8d2ce0f55cc9b54cc41486b5aa304eaa091e5",
+      "icon_url": "plugins/logo_library/logo.png",
+      "min_dispatcharr_version": "v0.34.0",
+      "discord_thread": "https://discord.com/channels/1340492560220684331/1570480168391282718",
+      "help_url": "https://github.com/swvn-dispatch/logo-library"
     }
   ]
 }
